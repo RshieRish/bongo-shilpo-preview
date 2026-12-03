@@ -1,6 +1,6 @@
-:HL["/bongo-shilpo-preview/_next/static/chunks/0sct7iwveyzu_.css","style"]
+:HL["/bongo-shilpo-preview/_next/static/chunks/1p2_s_5kli3qt.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"rajbari-skl04270","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"looks","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(store)","h":32,"c":"$Q2"}]]
-0:{"b":"fTAr75AlYs-FDo2OKRSHw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Dj_2wcBQ_Cj8HY3g3REx2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
