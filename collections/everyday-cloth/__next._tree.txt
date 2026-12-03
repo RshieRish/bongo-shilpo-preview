@@ -1,7 +1,7 @@
-:HL["/bongo-shilpo-preview/_next/static/chunks/3kv9hid_s6z3u.css","style"]
-:HL["/bongo-shilpo-preview/media/catalog/c4e2870d-4003-4715-b08f-910df0e48402/large.webp","image",{"fetchPriority":"high"}]
+:HL["/bongo-shilpo-preview/_next/static/chunks/2nr1s4uj2uvry.css","style"]
+:HL["/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp","image",{"fetchPriority":"high"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"everyday-cloth","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"collections","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(store)","h":32,"c":"$Q2"}]]
-0:{"b":"gBV9ltdKB9SQKduiAFbOc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"TQNKPZq7NA-BlycB8KK5W","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
