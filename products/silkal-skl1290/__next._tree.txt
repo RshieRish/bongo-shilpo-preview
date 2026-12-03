@@ -1,6 +1,6 @@
-:HL["/bongo-shilpo-preview/_next/static/chunks/2nr1s4uj2uvry.css","style"]
+:HL["/bongo-shilpo-preview/_next/static/chunks/3kv9hid_s6z3u.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"silkal-skl1290","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"products","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(store)","h":32,"c":"$Q2"}]]
-0:{"b":"syhGQlQYf4qz5GF8PCxne","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gBV9ltdKB9SQKduiAFbOc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
