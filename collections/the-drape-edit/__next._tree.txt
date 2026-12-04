@@ -1,8 +1,8 @@
-:HL["/bongo-shilpo-preview/_next/static/chunks/25l3pmbyb0xy4.css","style"]
+:HL["/bongo-shilpo-preview/_next/static/chunks/3uhpm_u5gap9i.css","style"]
 :HL["/bongo-shilpo-preview/_next/static/chunks/03b189bim-o2k.css","style"]
-:HL["/bongo-shilpo-preview/media/rajbari/runway/skl04438.webp","image",{"fetchPriority":"high"}]
+:HL["/bongo-shilpo-preview/media/catalog-scenes/saree-editorials/skl04438/portrait-05544f60d4b2.webp","image",{"fetchPriority":"high"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"the-drape-edit","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"collections","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(store)","h":32,"c":"$Q2"}]]
-0:{"b":"uE3kILEKQ8tm41PrAgCIM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"E2oGmaKigZm9urQYuVy8I","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
