@@ -1,5 +1,5 @@
-:HL["/bongo-shilpo-preview/_next/static/chunks/0s0k0edgo7uub.css","style"]
+:HL["/bongo-shilpo-preview/_next/static/chunks/25l3pmbyb0xy4.css","style"]
 :HL["/bongo-shilpo-preview/_next/static/chunks/03b189bim-o2k.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"AL2SewJU9MJECjfHDsFWR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uE3kILEKQ8tm41PrAgCIM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
