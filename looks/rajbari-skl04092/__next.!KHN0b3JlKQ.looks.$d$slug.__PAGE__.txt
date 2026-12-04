@@ -3,11 +3,11 @@
 5:I[96522,["$4"],"default"]
 6:I[82840,["$4"],"default"]
 d:"/bongo-shilpo-preview/_next/static/chunks/1_id7mkqitwvv.js"
-e:"/bongo-shilpo-preview/_next/static/chunks/3s4qze8h-o0co.js"
+e:"/bongo-shilpo-preview/_next/static/chunks/0dihgycxgfpw_.js"
 f:"/bongo-shilpo-preview/_next/static/chunks/3s9bum5i6l72z.js"
 10:"/bongo-shilpo-preview/_next/static/chunks/2bn4gf6-zuqxl.js"
-11:"/bongo-shilpo-preview/_next/static/chunks/0aeis_me94m58.js"
-12:"/bongo-shilpo-preview/_next/static/chunks/2-4xvgu6zt8j7.js"
+11:"/bongo-shilpo-preview/_next/static/chunks/2du6ag94qulkq.js"
+12:"/bongo-shilpo-preview/_next/static/chunks/1_5mwl069ykyp.js"
 13:I[36640,["$4","$d","$e","$f","$10","$11","$12"],""]
 14:"$Sreact.suspense"
 15:I[1557,["$4","$d","$e","$f","$10","$11","$12"],"LookExperience"]
@@ -24,11 +24,11 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 a:[["children",{"s":{"n":"slug","t":"d","k":"rajbari-skl04092","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"looks","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":"(store)","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Traditional Khun Kasuti Saree | Bong Shilpo"}],["$","meta","1",{"name":"description","content":"Digital drape preview of the Traditional Khun Kasuti Saree (SKL04092)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://rshierish.github.io/looks/rajbari-skl04092/"}],["$","meta","4",{"property":"og:title","content":"Traditional Khun Kasuti Saree | Bong Shilpo"}],["$","meta","5",{"property":"og:description","content":"Digital drape preview of the Traditional Khun Kasuti Saree (SKL04092)."}],["$","meta","6",{"property":"og:image","content":"https://rshierish.github.io/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Traditional Khun Kasuti Saree | Bong Shilpo"}],["$","meta","10",{"name":"twitter:description","content":"Digital drape preview of the Traditional Khun Kasuti Saree (SKL04092)."}],["$","meta","11",{"name":"twitter:image","content":"https://rshierish.github.io/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp"}],["$","link","12",{"rel":"icon","href":"/bongo-shilpo-preview/media/bongo-emblem-64.png","type":"image/png","sizes":"64x64"}],["$","$L20","13",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$9"}},"a":"$@22","u":"$@23","b":"E2oGmaKigZm9urQYuVy8I"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Traditional Khun Kasuti Saree | Bong Shilpo"}],["$","meta","1",{"name":"description","content":"Digital drape preview of the Traditional Khun Kasuti Saree (SKL04092)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://rshierish.github.io/looks/rajbari-skl04092/"}],["$","meta","4",{"property":"og:title","content":"Traditional Khun Kasuti Saree | Bong Shilpo"}],["$","meta","5",{"property":"og:description","content":"Digital drape preview of the Traditional Khun Kasuti Saree (SKL04092)."}],["$","meta","6",{"property":"og:image","content":"https://rshierish.github.io/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Traditional Khun Kasuti Saree | Bong Shilpo"}],["$","meta","10",{"name":"twitter:description","content":"Digital drape preview of the Traditional Khun Kasuti Saree (SKL04092)."}],["$","meta","11",{"name":"twitter:image","content":"https://rshierish.github.io/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp"}],["$","link","12",{"rel":"icon","href":"/bongo-shilpo-preview/media/bongo-emblem-64.png","type":"image/png","sizes":"64x64"}],["$","$L20","13",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$9"}},"a":"$@22","u":"$@23","b":"iRKIAVCWmzCtb2QR-gmVo"}
 24:I[12846,["$4"],"OutletBoundary"]
 17:["$","script","script-1",{"src":"/bongo-shilpo-preview/_next/static/chunks/2bn4gf6-zuqxl.js","async":true}]
-18:["$","script","script-2",{"src":"/bongo-shilpo-preview/_next/static/chunks/0aeis_me94m58.js","async":true}]
-19:["$","script","script-3",{"src":"/bongo-shilpo-preview/_next/static/chunks/2-4xvgu6zt8j7.js","async":true}]
+18:["$","script","script-2",{"src":"/bongo-shilpo-preview/_next/static/chunks/2du6ag94qulkq.js","async":true}]
+19:["$","script","script-3",{"src":"/bongo-shilpo-preview/_next/static/chunks/1_5mwl069ykyp.js","async":true}]
 1a:["$","$L24",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
 23:true
 9:300
