@@ -1,8 +1,8 @@
-:HL["/bongo-shilpo-preview/_next/static/chunks/0zea1343xagr3.css","style"]
+:HL["/bongo-shilpo-preview/_next/static/chunks/2_jdlau1fckl_.css","style"]
 :HL["/bongo-shilpo-preview/_next/static/chunks/03b189bim-o2k.css","style"]
 :HL["/bongo-shilpo-preview/media/prao-jewelry/10154203283745/56200505426209-1789900422.webp","image",{"fetchPriority":"high"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"prao-jewelry","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"collections","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(store)","h":32,"c":"$Q2"}]]
-0:{"b":"ZHyypM73MKHgCD5809y70","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jB4gtXW6muVAeUwEc8qA8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
