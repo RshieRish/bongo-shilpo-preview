@@ -3,11 +3,11 @@
 5:I[96522,["$4"],"default"]
 6:I[82840,["$4"],"default"]
 d:"/bongo-shilpo-preview/_next/static/chunks/16lwksfx0z0q6.js"
-e:"/bongo-shilpo-preview/_next/static/chunks/0ryc6gwvu_-is.js"
+e:"/bongo-shilpo-preview/_next/static/chunks/26h1d9vgtcz_z.js"
 f:"/bongo-shilpo-preview/_next/static/chunks/3s9bum5i6l72z.js"
 10:"/bongo-shilpo-preview/_next/static/chunks/0zghzbeqti6f1.js"
 11:"/bongo-shilpo-preview/_next/static/chunks/20or2-93js0fr.js"
-12:"/bongo-shilpo-preview/_next/static/chunks/3y0ghhhvx82vu.js"
+12:"/bongo-shilpo-preview/_next/static/chunks/00tq6zlhiyqr6.js"
 13:I[36640,["$4","$d","$e","$f","$10","$11","$12"],""]
 14:"$Sreact.suspense"
 15:I[1557,["$4","$d","$e","$f","$10","$11","$12"],"LookExperience"]
@@ -23,14 +23,14 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 a:[["children",{"s":{"n":"slug","t":"d","k":"rajbari-skl04352","s":["jewelry"]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"looks","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":"(store)","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ilkal Patteda Anchu Kasuti Saree | Bong Shilpo"}],["$","meta","1",{"name":"description","content":"Digital drape preview of the Ilkal Patteda Anchu Kasuti Saree (SKL04352)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://rshierish.github.io/looks/rajbari-skl04352/"}],["$","meta","4",{"property":"og:title","content":"Ilkal Patteda Anchu Kasuti Saree | Bong Shilpo"}],["$","meta","5",{"property":"og:description","content":"Digital drape preview of the Ilkal Patteda Anchu Kasuti Saree (SKL04352)."}],["$","meta","6",{"property":"og:image","content":"https://rshierish.github.io/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Ilkal Patteda Anchu Kasuti Saree | Bong Shilpo"}],["$","meta","10",{"name":"twitter:description","content":"Digital drape preview of the Ilkal Patteda Anchu Kasuti Saree (SKL04352)."}],["$","meta","11",{"name":"twitter:image","content":"https://rshierish.github.io/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp"}],["$","link","12",{"rel":"icon","href":"/bongo-shilpo-preview/media/bongo-emblem-64.png","type":"image/png","sizes":"64x64"}],["$","$L21","13",{}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$9"}},"a":"$@23","u":"$@24","b":"kmfYDp4MCOrRrEbrqn83w"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ilkal Patteda Anchu Kasuti Saree | Bong Shilpo"}],["$","meta","1",{"name":"description","content":"Digital drape preview of the Ilkal Patteda Anchu Kasuti Saree (SKL04352)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://rshierish.github.io/looks/rajbari-skl04352/"}],["$","meta","4",{"property":"og:title","content":"Ilkal Patteda Anchu Kasuti Saree | Bong Shilpo"}],["$","meta","5",{"property":"og:description","content":"Digital drape preview of the Ilkal Patteda Anchu Kasuti Saree (SKL04352)."}],["$","meta","6",{"property":"og:image","content":"https://rshierish.github.io/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Ilkal Patteda Anchu Kasuti Saree | Bong Shilpo"}],["$","meta","10",{"name":"twitter:description","content":"Digital drape preview of the Ilkal Patteda Anchu Kasuti Saree (SKL04352)."}],["$","meta","11",{"name":"twitter:image","content":"https://rshierish.github.io/bongo-shilpo-preview/media/rajbari/runway/skl1023.webp"}],["$","link","12",{"rel":"icon","href":"/bongo-shilpo-preview/media/bongo-emblem-64.png","type":"image/png","sizes":"64x64"}],["$","$L21","13",{}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$9"}},"a":"$@23","u":"$@24","b":"gdWsVS8gM3Dsi__MYmrZ8"}
 25:I[45863,["$4","$d","$e","$f","$10","$11","$12"],"PreviewLook"]
 26:I[12846,["$4"],"OutletBoundary"]
 16:["$","$L25",null,{"look":"$c:0:1:d:r:props:children:0:props:children:2:props:fallback:props:looks:0"}]
 17:["$","script","script-0",{"src":"/bongo-shilpo-preview/_next/static/chunks/3s9bum5i6l72z.js","async":true}]
 18:["$","script","script-1",{"src":"/bongo-shilpo-preview/_next/static/chunks/0zghzbeqti6f1.js","async":true}]
 19:["$","script","script-2",{"src":"/bongo-shilpo-preview/_next/static/chunks/20or2-93js0fr.js","async":true}]
-1a:["$","script","script-3",{"src":"/bongo-shilpo-preview/_next/static/chunks/3y0ghhhvx82vu.js","async":true}]
+1a:["$","script","script-3",{"src":"/bongo-shilpo-preview/_next/static/chunks/00tq6zlhiyqr6.js","async":true}]
 1b:["$","$L26",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 24:true
 9:300
